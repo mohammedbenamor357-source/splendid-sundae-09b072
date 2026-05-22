@@ -1,0 +1,9 @@
+@import "tailwindcss" source("../");
+
+body {
+  margin: 0;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
